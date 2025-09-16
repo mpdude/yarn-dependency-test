@@ -1,0 +1,10 @@
+{
+    "name": "foo-bar",
+    "dependencies": {
+        "lazysizes": "^5.0",
+        "@webfactoryde/cascading-select": "^0.1.3",
+        "slick-slider": "^1.8.2",
+        "@webfactoryde/baseline-reset": "1.1.0"
+    },
+    "type": "module"
+}

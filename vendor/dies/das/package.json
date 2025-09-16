@@ -1,0 +1,9 @@
+{
+    "name": "dies-das",
+    "dependencies": {
+        "lazysizes": "^5.0",
+        "foo-bar": "portal:../../foo/bar",
+        "@webfactoryde/baseline-reset": "1.0.0"
+    },
+    "type": "module"
+}
