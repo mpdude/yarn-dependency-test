@@ -10,6 +10,6 @@
     "sass-embedded": "^1.92.1",
     "sass-loader": "^16.0.5",
     "slick-slider": "^1.8.2",
-    "webfactory-gulp-preset": "^3.4.0"
+    "webfactory-gulp-preset": "webfactory/webfactory-gulp-preset#webpack-sass-loader"
   }
 }
