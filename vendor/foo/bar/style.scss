@@ -4,4 +4,4 @@
   Das hier ist das baseline-reset aus v1.1.0, deklariert als Abhängigkeit von "foo/bar".
   Das entry file heisst schon "index.scss", und es enthält auch das "video"-Element.
 */
-@import "pkg:@webfactoryde/baseline-reset";
+@use "pkg:@webfactoryde/baseline-reset";
