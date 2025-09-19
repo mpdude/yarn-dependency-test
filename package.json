@@ -2,10 +2,14 @@
   "packageManager": "yarn@4.9.4",
   "dependencies": {
     "@webfactoryde/cascading-select": "^0.1.2",
+    "css-loader": "^7.1.2",
     "dies-das": "portal:vendor/dies/das",
     "lazysizes": "^3.0",
+    "mini-css-extract-plugin": "^2.9.4",
     "sass": "^1.92.1",
-    "slick-slider": "^1.8.2"
-  },
-  "type": "module"
+    "sass-embedded": "^1.92.1",
+    "sass-loader": "^16.0.5",
+    "slick-slider": "^1.8.2",
+    "webfactory-gulp-preset": "^3.4.0"
+  }
 }
