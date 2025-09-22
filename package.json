@@ -4,8 +4,7 @@
     "@webfactoryde/cascading-select": "^0.1.2",
     "dies-das": "portal:vendor/dies/das",
     "lazysizes": "^3.0",
-    "sass": "^1.92.1",
-    "slick-slider": "^1.8.2"
-  },
-  "type": "module"
+    "sass-embedded": "^1.93.0",
+    "webfactory-gulp-preset": "webfactory/webfactory-gulp-preset#fix_dart_sass_compatibility"
+  }
 }
