@@ -8118,7 +8118,7 @@ __metadata:
     dies-das: "portal:vendor/dies/das"
     lazysizes: "npm:^3.0"
     sass-embedded: "npm:^1.93.0"
-    webfactory-gulp-preset: "webfactory/webfactory-gulp-preset#gulp-sass-v6"
+    webfactory-gulp-preset: "webfactory/webfactory-gulp-preset#fix_dart_sass_compatibility"
   languageName: unknown
   linkType: soft
 
@@ -9816,9 +9816,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"webfactory-gulp-preset@webfactory/webfactory-gulp-preset#gulp-sass-v6":
-  version: 3.4.0
-  resolution: "webfactory-gulp-preset@https://github.com/webfactory/webfactory-gulp-preset.git#commit=77e8db6ea388b9344d1e2e084d28f4ea5d111d01"
+"webfactory-gulp-preset@webfactory/webfactory-gulp-preset#fix_dart_sass_compatibility":
+  version: 3.5.0
+  resolution: "webfactory-gulp-preset@https://github.com/webfactory/webfactory-gulp-preset.git#commit=b00a77104683f91614bd5e2935896f8359c0e2a1"
   dependencies:
     "@babel/core": "npm:^7.13.8"
     "@babel/plugin-transform-runtime": "npm:^7.25.9"
@@ -9851,7 +9851,7 @@ __metadata:
     through2: "npm:^4.0.2"
     webpack: "npm:^5.47.0"
     webpack-stream: "npm:^7.0.0"
-  checksum: 10c0/d4f402ca779024fa11e9575b327a269a3be5dd986f3732437951ed4d3a3bf57c97fde76f00bce6b7ea02b9090b2fa6e4f664839986e8d20ab1b6e72e2ab3fda1
+  checksum: 10c0/5e4dc1b0c91a4e251a2264b5eb4e13c6417763db9a1ebfbcd0057ea80ab7cd558c56d8c37e38c0375cfda9b5f8784ed7999768bb1f1899254b5bc0fc432e0dc9
   languageName: node
   linkType: hard
 
